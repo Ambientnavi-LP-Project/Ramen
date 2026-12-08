@@ -80,7 +80,6 @@ src/store.njk        （見た目のひな型：1枚）
 | 社内名称 | ページ | モーニング |
 |---|---|---|
 | 浅草商店街1F | https://burger.halal-food-wagyu.com/tokyo/asakusa-shotengai/ | |
-| 新大久保1F | https://burger.halal-food-wagyu.com/tokyo/shin-okubo/ | |
 | 東銀座1F | https://burger.halal-food-wagyu.com/tokyo/higashi-ginza/ | あり |
 | お初天神1F | https://burger.halal-food-wagyu.com/osaka/ohatsu-tenjin/ | あり |
 | 京都駅前1F | https://burger.halal-food-wagyu.com/kyoto/kyoto-station/ | あり |

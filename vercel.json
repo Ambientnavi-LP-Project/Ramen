@@ -34,6 +34,36 @@
       "source": "/kyoto/gojozaka/",
       "destination": "https://halal-food-wagyu.com/kyoto/gots-gojozaka-ramen/",
       "permanent": true
+    },
+    {
+      "source": "/kyoto/arashiyama",
+      "destination": "https://burger.halal-food-wagyu.com/kyoto/arashiyama/",
+      "permanent": true
+    },
+    {
+      "source": "/kyoto/arashiyama/",
+      "destination": "https://burger.halal-food-wagyu.com/kyoto/arashiyama/",
+      "permanent": true
+    },
+    {
+      "source": "/kyoto/kinkakuji",
+      "destination": "/kyoto/nishikiichiba/",
+      "permanent": true
+    },
+    {
+      "source": "/kyoto/kinkakuji/",
+      "destination": "/kyoto/nishikiichiba/",
+      "permanent": true
+    },
+    {
+      "source": "/tokyo/shin-okubo",
+      "destination": "https://halal-food-wagyu.com/tokyo/shinjuku-higashiguchi/",
+      "permanent": true
+    },
+    {
+      "source": "/tokyo/shin-okubo/",
+      "destination": "https://halal-food-wagyu.com/tokyo/shinjuku-higashiguchi/",
+      "permanent": true
     }
   ]
 }
