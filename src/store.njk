@@ -694,7 +694,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     Reserve <span>→</span>
   </a>
   {% else %}
-  <a href="tel:+{{ store.tel_raw }}" class="lp-nav__cta" data-ga-event="tel_click">
+  <a href="tel:+{{ store.tel_raw }}" class="lp-nav__cta" data-ga-event="tel_click" data-ga-location="header">
     Call <span>→</span>
   </a>
   {% endif %}
@@ -703,7 +703,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <main id="top">
 
 <!-- ============ HERO（フルスクリーンスライドショー + 巨大「麺」）============ -->
-<section class="hero">
+<section data-section="hero" class="hero">
 
   <!-- ヒーロー背景（単一画像） -->
   <div class="hero__slideshow" id="heroSlideshow">
@@ -735,7 +735,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <span class="arrow">→</span>
           </a>
           {% else %}
-          <a href="tel:+{{ store.tel_raw }}" class="hero__cta-primary" data-ga-event="tel_click">
+          <a href="tel:+{{ store.tel_raw }}" class="hero__cta-primary" data-ga-event="tel_click" data-ga-location="hero">
             <span class="corner tl"></span>
             <span class="corner tr"></span>
             <span class="corner bl"></span>
@@ -744,7 +744,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <span class="arrow">→</span>
           </a>
           {% endif %}
-          <a href="tel:+{{ store.tel_raw }}" class="hero__cta-tel" data-ga-event="tel_click">
+          <a href="tel:+{{ store.tel_raw }}" class="hero__cta-tel" data-ga-event="tel_click" data-ga-location="hero">
             {{ store.tel_display }}
           </a>
         </div>
@@ -771,7 +771,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 <!-- ============ THE BOWL ============ -->
-<section class="bowl-section">
+<section data-section="bowl" class="bowl-section">
   <div class="bowl__head">
     <div class="bowl__chapter">The Bowl</div>
     <h2 class="bowl__title">A bowl <em>worth flying for.</em></h2>
@@ -819,7 +819,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 <!-- ============ FLAVORS ============ -->
-<section class="flavors-section">
+<section data-section="flavors" class="flavors-section">
   <div class="flavors__head">
     <div class="flavors__chapter">Flavors</div>
     <h2 class="flavors__title">Choose your <em>broth.</em></h2>
@@ -883,7 +883,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 <!-- ============ TORCH ============ -->
-<section class="torch-section">
+<section data-section="torch" class="torch-section">
   <div class="torch__inner">
     <div class="torch__copy">
       <div class="torch__chapter">The Experience</div>
@@ -925,7 +925,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <template data-hidden="1962">
 <!-- ============ STORY ============ -->
-<section class="story-section">
+<section data-section="story" class="story-section">
   <div class="story__inner">
 
     <div class="story__photo">
@@ -953,7 +953,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </template>
 
 <!-- ============ TRUST ============ -->
-<section class="trust-section">
+<section data-section="halal" class="trust-section">
   <div class="trust__inner">
 
     <div class="trust__copy">
@@ -1000,7 +1000,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- ============ REVIEWS ============ -->
 {% if store.rating %}
 <template data-hidden="tripadvisor">
-<section class="reviews-section">
+<section data-section="reviews" class="reviews-section">
 
   <div class="reviews__head reviews__head--center">
     <div class="reviews__chapter">Reviews</div>
@@ -1040,7 +1040,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 {% endif %}
 
 <!-- ============ ACCESS ============ -->
-<section class="access-section">
+<section data-section="access" class="access-section">
 
   <div class="access__head">
     <div class="access__chapter">Access</div>
@@ -1056,7 +1056,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         src="{{ store.maps_embed }}"
         loading="lazy" referrerpolicy="no-referrer-when-downgrade"
         title="{{ store.station_en }} — {{ store.name_full_en }} map"></iframe>
-      <a class="open-link" href="{{ store.maps_link }}" target="_blank" rel="noopener" data-ga-event="map_click">↗ Directions</a>
+      <a class="open-link" href="{{ store.maps_link }}" target="_blank" rel="noopener" data-ga-event="map_click" data-ga-location="access">↗ Directions</a>
     </div>
     {% endif %}
 
@@ -1083,7 +1083,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
         <div class="row">
           <span class="rk">Phone</span>
-          <span class="rv"><em><a href="tel:+{{ store.tel_raw }}" style="color:inherit;text-decoration:none" data-ga-event="tel_click">{{ store.tel_display }}</a></em><small>Reservations welcome</small></span>
+          <span class="rv"><em><a href="tel:+{{ store.tel_raw }}" style="color:inherit;text-decoration:none" data-ga-event="tel_click" data-ga-location="access">{{ store.tel_display }}</a></em><small>Reservations welcome</small></span>
         </div>
         <div class="row">
           <span class="rk">Address</span>
@@ -1123,7 +1123,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 <!-- ============ RESERVE ============ -->
-<section class="reserve-section" id="reserve">
+<section data-section="reserve" class="reserve-section" id="reserve">
   <div class="reserve__inner">
 
     <div class="reserve__chapter">Reserve</div>
@@ -1145,11 +1145,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         Reserve online <span class="arrow">→</span>
       </a>
       {% else %}
-      <a class="reserve__cta-primary" href="tel:+{{ store.tel_raw }}" data-ga-event="tel_click">
+      <a class="reserve__cta-primary" href="tel:+{{ store.tel_raw }}" data-ga-event="tel_click" data-ga-location="reserve">
         Call to reserve <span class="arrow">→</span>
       </a>
       {% endif %}
-      <a class="reserve__cta-secondary" href="tel:+{{ store.tel_raw }}" data-ga-event="tel_click">
+      <a class="reserve__cta-secondary" href="tel:+{{ store.tel_raw }}" data-ga-event="tel_click" data-ga-location="reserve">
         <span class="icon">☎</span>
         <span>
           {{ store.tel_display }}
@@ -1162,10 +1162,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <a href="mailto:{{ store.email }}?subject=Question%20about%20{{ store.name_full_en | urlencode }}">
         Ask a question · <em>{{ store.email }}</em>
       </a>
-      {% if store.maps_link %}<a href="{{ store.maps_link }}" target="_blank" rel="noopener" data-ga-event="map_click">
+      {% if store.maps_link %}<a href="{{ store.maps_link }}" target="_blank" rel="noopener" data-ga-event="map_click" data-ga-location="reserve">
         Directions · <em>{{ store.station_en }}</em>
       </a>{% endif %}
-      {% if store.instagram_url %}<a href="{{ store.instagram_url }}" target="_blank" rel="noopener" class="alt-instagram" data-ga-event="outbound_click">
+      {% if store.instagram_url %}<a href="{{ store.instagram_url }}" target="_blank" rel="noopener" class="alt-instagram" data-ga-event="outbound_click" data-ga-location="reserve">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
           <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
           <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
@@ -1201,7 +1201,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       Check Availability <span>→</span>
     </a>
     {% else %}
-    <a class="sticky-live__cta" href="tel:+{{ store.tel_raw }}" data-ga-event="tel_click">
+    <a class="sticky-live__cta" href="tel:+{{ store.tel_raw }}" data-ga-event="tel_click" data-ga-location="float_cta">
       Call us <span>→</span>
     </a>
     {% endif %}
@@ -1287,6 +1287,40 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       channel: 'default'
     });
   }, true);
+</script>
+<script>
+/* === セクション到達計測（どこまで読まれたか）===
+   data-section を持つ要素が画面に入ったら、1ページ表示につき1回だけ送る。
+   - GA4: dataLayer に event "section_view" / event_label=セクション名
+     （店舗・業態などは head で dataLayer に積んだ値が GTM 側でそのまま使われる）
+   - Clarity: カスタムイベント "section_<名前>"（録画・ヒートマップの絞り込み用） */
+(function () {
+  function init() {
+    if (!('IntersectionObserver' in window)) return;
+    window.dataLayer = window.dataLayer || [];
+    var seen = {};
+    function onSeen(entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        var name = en.target.getAttribute('data-section');
+        if (!name || seen[name]) return;
+        seen[name] = true;
+        if (en.target._secObs) en.target._secObs.unobserve(en.target);
+        window.dataLayer.push({ event: 'section_view', event_label: name });
+        if (typeof window.clarity === 'function') { try { window.clarity('event', 'section_' + name); } catch (e) {} }
+      });
+    }
+    /* 通常セクション：上端が画面の上70%に入った時点で到達（縦長セクションでも発火する） */
+    var io = new IntersectionObserver(onSeen, { threshold: 0, rootMargin: '0px 0px -30% 0px' });
+    /* フッター：ページ最下部で上70%まで上がらないため、少しでも見えたら到達 */
+    var ioEnd = new IntersectionObserver(onSeen, { threshold: 0 });
+    document.querySelectorAll('[data-section]').forEach(function (el) {
+      if (el.tagName === 'FOOTER') { el._secObs = ioEnd; ioEnd.observe(el); }
+      else if (el.offsetParent !== null || getComputedStyle(el).position === 'fixed') { el._secObs = io; io.observe(el); }
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();
 </script>
 
 {% include "partials/acq-forward.njk" %}
