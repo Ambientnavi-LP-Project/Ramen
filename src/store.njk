@@ -112,6 +112,10 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:1;bac
 .hero__slide.is-active img{
   transform:scale(1.08);
 }
+/* PCは横長版を右寄せで表示（どんぶりが切れないように） */
+@media (min-width:900px){
+  .hero__slide img{object-position:right center;transform-origin:85% 50%}
+}
 @media (prefers-reduced-motion:reduce){
   .hero__slide img{transition:none}
   .hero__slide.is-active img{transform:none}
@@ -709,7 +713,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <!-- ヒーロー背景（単一画像） -->
   <div class="hero__slideshow" id="heroSlideshow">
     <div class="hero__slide is-active">
-      <img src="/ramen-image/hero.jpg" alt="{{ store.name_full_en }} — signature halal wagyu ramen" fetchpriority="high">
+      <!-- スマホ: 縦長の元画像 / PC: 背景の石の板を左に延ばした横長版（どんぶりを右に寄せ、左に文字を置く） -->
+      <picture>
+        <source media="(min-width:900px)" srcset="/ramen-image/hero-v2-wide.jpg">
+        <img src="/ramen-image/hero-v2.jpg" alt="{{ store.name_full_en }} — signature halal wagyu ramen" fetchpriority="high">
+      </picture>
     </div>
   </div>
 
