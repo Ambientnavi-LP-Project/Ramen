@@ -309,6 +309,7 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:1;bac
   content:"";position:absolute;left:0;right:0;bottom:0;height:1px;
   background:rgba(212,175,110,0.3);transition:background 0.3s;
 }
+.hero__cta-map::before{content:none}
 .hero__cta-tel:hover{color:var(--gold);opacity:1}
 .hero__cta-tel:hover::after{background:var(--gold)}
 
@@ -753,9 +754,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <span class="arrow">→</span>
           </a>
           {% endif %}
+          {% if not store.tablecheck_url and store.maps_link %}
+          {# 電話予約の店舗はメインボタンが電話なので、2つ目は地図（道案内）にする #}
+          <a href="{{ store.maps_link }}" target="_blank" rel="noopener" class="hero__cta-tel hero__cta-map" data-ga-event="map_click" data-ga-location="hero">
+            Get Directions →
+          </a>
+          {% else %}
           <a href="tel:+{{ store.tel_raw }}" class="hero__cta-tel" data-ga-event="tel_click" data-ga-location="hero">
             {{ store.tel_display }}
           </a>
+          {% endif %}
         </div>
 
       </div>
