@@ -681,6 +681,7 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:1;bac
 .engage-dialog__foot a{color:var(--gold);text-decoration:none;font-family:var(--serif);font-style:italic;font-size:15px;letter-spacing:0;text-transform:none;font-weight:500;border-bottom:1px solid var(--gold-dim);padding-bottom:1px}
 @media (max-width:540px){.engage-dialog__panel{padding:36px 24px 26px}}
 </style>
+{% set LD_DOMAIN = "ramen.halal-food-wagyu.com" %}{% set LD_CUISINE = ["Japanese","Wagyu","Ramen"] %}{% include "restaurant-jsonld.njk" %}
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
